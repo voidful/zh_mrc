@@ -8,6 +8,8 @@ python3 inspect_mrc.py --dataset drcd --split dev --strict
 
 這份檔案有 **383 篇、1,000 段、3,524 題、7,048 筆答案**。每題可能有多筆參考答案。`matched=7048`、`mismatched=0`，全部答案都能按位置從原文切出。這項檢查只驗證字串位置，無法判斷答案在語意上是否正確。
 
+[資料檢查工具](inspect_mrc.py) · [檢查規則測試](test_inspect_mrc.py)
+
 ## 選擇資料
 
 | 資料夾 | 文字與範圍 | 訓練 train | 開發 dev | 測試 test |
